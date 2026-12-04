@@ -2,7 +2,7 @@
 
 IITBBSphere is a Next.js community platform for IIT Bhubaneswar students. It brings academic resources, branch communities, JEE preparation resources, semester information, birthday wishes, and role-based administration into a single responsive application.
 
-**Live demo:** https://civil-sphere-iitbbs.vercel.app
+**Live demo:** https://iitbbsphere.vercel.app
 
 ## Features
 
