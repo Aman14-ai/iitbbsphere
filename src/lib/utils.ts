@@ -34,7 +34,8 @@ export const categorizeFile = (fileName: string): keyof FileGroup => {
   if (
     lowerName.includes("assignment") ||
     lowerName.includes("homework") ||
-    lowerName.includes("problem set")
+    lowerName.includes("problem set")||
+    lowerName.includes("dpp")
   ) {
     return "assignments";
   }
