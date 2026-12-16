@@ -23,6 +23,7 @@ interface Props {
 
 // Enhanced subjects array with display names and emojis for better UX
 const subjects = [
+  { id: "gate", name: "Gate", icon: "🚪" },
   { id: "physics", name: "Physics", icon: "⚛️" },
   { id: "physical", name: "Physical Chemistry", icon: "🧪" },
   { id: "organic", name: "Organic Chemistry", icon: "🌿" },
